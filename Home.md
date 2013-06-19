@@ -9,8 +9,8 @@ Uses [DDBC](https://github.com/buggins/hibernated) D DataBase Connector as DB ab
 Current status
 --------------------
 
-You can annotate your classes with Hibernate-like [Annotations](Annotations), to add persistance.
-Hibernated [Session](Session) allows to save, update, delete, load objects from DB, query DB using [HQL](HQL) (Hibernate Query Language).
+You can annotate your classes with Hibernate-like [Annotations](wiki/Annotations), to add persistance.
+Hibernated [Session](wiki/Session) allows to save, update, delete, load objects from DB, query DB using [HQL](wiki/HQL) (Hibernate Query Language).
 
 Simple properties of supported: you can annotate fields, D properties or getter+setter pairs in your class, of types string, byte, short, int, long, ubyte, ushort, uint, ulong, byte[], ubyte[], DateTime, Date, TimeOfDay; for non-nullable types to support Null value use Nullable! template or defined aliases like Long, Int, etc.
 
