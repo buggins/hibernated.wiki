@@ -1,7 +1,7 @@
 Query
 =================
 
-Query is [HibernateD] interface to run parametrized queries written in [HQL](wiki/HQL) - SQL-like language.
+Query is [HibernateD](wiki/Home) interface to run parametrized queries written in [HQL](wiki/HQL) - SQL-like language.
 
 
 Similar to Hibernate [Query](http://docs.jboss.org/hibernate/core/3.5/api/org/hibernate/Query.html)
