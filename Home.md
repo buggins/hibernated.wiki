@@ -1,6 +1,6 @@
 HibernateD ORM
 ===============
-NOTE: Project has been moved to GitHub from SourceForge, for DUB repository support.
+NOTE: Project has been moved to GitHub from SourceForge, for [DUB](http://registry.vibed.org/) repository support.
 
 HibernateD is ORM (Object/Relation Mapping) library for D language with interface and annotations similar to [Hibernate](http://hibernate.org/) ORM for Java.
 
