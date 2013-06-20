@@ -131,8 +131,8 @@ Sample code
 Latest changes
 -------------------
 
-Added DB tables and indexes generation.
-Added DDBC SQLite driver.
+* Added DB tables and indexes generation.
+* Added DDBC SQLite driver.
 
 TODO
 ------------
