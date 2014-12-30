@@ -67,22 +67,22 @@ Sample code
             LazyCollection!User users;
         }
 
+        // create metadata from annotations
+        EntityMetaData schema = new SchemaInfoImpl!(User, Customer, AccountType, T1, TypeTest, Address, Role, GeneratorTest);
 
-        // setup DB connection
+
+        // setup DB connection pool
         MySQLDriver driver = new MySQLDriver();
         string url = MySQLDriver.generateUrl(MYSQL_UNITTEST_HOST, MYSQL_UNITTEST_PORT, MYSQL_UNITTEST_DB);
         string[string] params = MySQLDriver.setUserAndPassword(MYSQL_UNITTEST_USER, MYSQL_UNITTEST_PASSWORD);
         DataSource ds = ConnectionPoolDataSourceImpl(driver, url, params);
-
-        // create metadata from annotations
-        EntityMetaData schema = new SchemaInfoImpl!(User, Customer, AccountType, T1, TypeTest, Address, Role, GeneratorTest);
 
         // create session factory
         Dialect dialect = new MySQLDialect();
         SessionFactory factory = new SessionFactoryImpl(schema, dialect, ds);
         scope(exit) factory.close();
 
-        // create session
+        // create HibernateD session
         Session sess = factory.openSession();
         scope(exit) sess.close();
 
