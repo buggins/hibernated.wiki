@@ -68,13 +68,14 @@ Sample code
         }
 
         // create metadata from annotations
-        EntityMetaData schema = new SchemaInfoImpl!(User, Customer, AccountType, T1, TypeTest, Address, Role, GeneratorTest);
+        EntityMetaData schema = new SchemaInfoImpl!(User, Customer, AccountType, 
+                                T1, TypeTest, Address, Role, GeneratorTest);
 
 
         // setup DB connection pool
         MySQLDriver driver = new MySQLDriver();
-        string url = MySQLDriver.generateUrl(MYSQL_UNITTEST_HOST, MYSQL_UNITTEST_PORT, MYSQL_UNITTEST_DB);
-        string[string] params = MySQLDriver.setUserAndPassword(MYSQL_UNITTEST_USER, MYSQL_UNITTEST_PASSWORD);
+        string url = MySQLDriver.generateUrl("localhost", 3306, "testdb");
+        string[string] params = MySQLDriver.setUserAndPassword("testuser", "testpassword");
         DataSource ds = ConnectionPoolDataSourceImpl(driver, url, params);
 
         // create session factory
