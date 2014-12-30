@@ -22,9 +22,7 @@ Simple properties of supported: you can annotate fields, D properties or getter+
 Sample code
 --------------------
 
-        import ddbc.drivers.mysqlddbc;
         import hibernated.core;
-        import hibernated.dialects.mysqldialect;
 
         // Annotations of entity classes
         class User {
