@@ -4,7 +4,7 @@ NOTE: Project has been moved to GitHub from SourceForge, for [DUB](http://regist
 
 HibernateD is ORM (Object/Relation Mapping) library for D language with interface and annotations similar to [Hibernate](http://hibernate.org/) ORM for Java.
 
-Uses [DDBC](https://github.com/buggins/hibernated) D DataBase Connector as DB abstraction layer.
+Uses [DDBC](https://github.com/buggins/ddbc) D DataBase Connector as DB abstraction layer.
 
 Current status
 --------------------
